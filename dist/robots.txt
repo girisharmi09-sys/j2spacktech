@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://j2spacktech.com/sitemap.xml
